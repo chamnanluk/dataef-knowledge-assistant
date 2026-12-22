@@ -1,0 +1,12 @@
+title: DataEF Technical FAQ
+language: en
+tags:
+  - faq
+  - retrieval
+entries:
+  - question: How does DataEF combine dense and lexical search?
+    answer: DataEF uses 1-based Reciprocal Rank Fusion (RRF) with default k=60 to merge ChromaDB dense cosine similarity rankings and BM25 lexical rankings.
+  - question: How are external cloud LLM providers enabled?
+    answer: External providers such as Gemini are strictly opt-in via explicit YAML configuration (provider=gemini) and the GEMINI_API_KEY environment variable.
+  - question: What file formats are supported during ingestion?
+    answer: Supported formats include Markdown (.md), plain text (.txt), YAML (.yaml, .yml), and PDF (.pdf) files.

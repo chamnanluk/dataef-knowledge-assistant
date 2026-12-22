@@ -1,0 +1,39 @@
+cases:
+  - question: What local Ollama models are recommended for an 8 GB VRAM workstation?
+    expected_sources:
+      - data/sample_docs/dataef_governance_en.md
+    expected_keywords:
+      - qwen2.5:7b-instruct
+      - nomic-embed-text
+    language: en
+
+  - question: How does DataEF handle unchanged documents during re-ingestion?
+    expected_sources:
+      - data/sample_docs/dataef_governance_en.md
+    expected_keywords:
+      - SHA-256
+      - skips
+    language: en
+
+  - question: How does DataEF combine ChromaDB dense search and BM25 lexical search?
+    expected_sources:
+      - data/sample_docs/dataef_faq.yaml
+    expected_keywords:
+      - Reciprocal Rank Fusion
+      - RRF
+    language: en
+
+  - question: What file formats are supported during ingestion?
+    expected_sources:
+      - data/sample_docs/dataef_faq.yaml
+    expected_keywords:
+      - Markdown
+      - PDF
+    language: en
+
+  - question: ហេតុអ្វីបានជាឯកសារភាសាខ្មែរត្រូវធ្វើស្តង់ដារ Unicode NFC?
+    expected_sources:
+      - data/sample_docs/dataef_policy_km.md
+    expected_keywords:
+      - Unicode NFC
+    language: km

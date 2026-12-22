@@ -1,0 +1,18 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Local vector/lexical store & secrets
+.env
+.dataef_store/
+.dataef_store_ollama/
+.dataef_store_bgem3/
+data/pdfs/
+data/sample_docs/*.pdf
